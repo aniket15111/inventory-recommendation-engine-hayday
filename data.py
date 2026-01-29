@@ -1,18 +1,17 @@
 import pandas as pd
 
-levels_unlocks_df = pd.DataFrame({
-    "Level": list(range(1, 21)),
-    "DairyCount": [1,1,1,1,1,1,2,2,2,2,2,2,2,2,3,3,3,3,3,3],
-    "SugarCount": [1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2],
-    "AnimalCount": [2,2,2,2,3,3,3,3,3,3,4,4,4,4,4,4,5,5,5,5],
-    "FoodCount": [2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,12]
-})
+# Load your Excel data with the encoding fix for Excel-generated CSVs
+try:
+    levels_unlocks_df = pd.read_csv('hayday_data.csv', encoding='latin1')
+except:
+    levels_unlocks_df = pd.read_csv('hayday_data.csv', encoding='cp1252')
 
-category_config_df = pd.DataFrame({
-    "Category": [
-        "Dairy","Sugars","AnimalProducts","AllFoods",
-        "ExpansionItems","MineTools","AxesAndSaws","FreeBuffer"
-    ],
-    "Percent": [0.10,0.08,0.12,0.20,0.25,0.08,0.07,0.10],
-    "SafetyFactor": [1.3,1.3,1.25,1.4,None,None,None,None]
-})
+# Total Percent sums to 0.95, leaving 0.05 (5%) for free space
+category_config_df = pd.DataFrame([
+    {"Category": "Dairy", "Percent": 0.12, "SafetyFactor": 1.0},
+    {"Category": "Sugars", "Percent": 0.12, "SafetyFactor": 1.0},
+    {"Category": "AllFoods", "Percent": 0.58, "SafetyFactor": 0.85}, # Lowered to increase item counts
+    {"Category": "Expansion", "Percent": 0.08, "SafetyFactor": 1.0},
+    {"Category": "LandClearing", "Percent": 0.02, "SafetyFactor": 1.0}, # Minimal priority
+    {"Category": "AnimalProducts", "Percent": 0.03, "SafetyFactor": 1.0}
+])

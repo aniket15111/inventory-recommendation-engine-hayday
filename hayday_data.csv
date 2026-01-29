@@ -1,0 +1,127 @@
+Level,DairyCount,SugarCount,AnimalCount,FoodCount,New Food Item Unlocked
+1,0,0,1,0,-
+2,0,0,1,1,Bread
+3,0,0,1,1,-
+4,0,0,1,1,-
+5,0,0,1,1,-
+6,1,0,2,1,(Cream unlocked - Dairy)
+7,1,1,2,2,Corn Bread
+8,1,1,2,3,Popcorn
+9,2,1,2,4,Pancake
+10,2,1,3,5,Cookie
+11,2,1,3,6,Bacon and Eggs
+12,3,1,3,6,(Cheese unlocked - Dairy)
+13,3,2,3,6,-
+14,3,2,3,7,Carrot Pie
+15,3,2,3,8,Pumpkin Pie
+16,3,2,4,9,Buttered Popcorn
+17,3,2,4,10,Sweater
+18,3,3,4,13,"Bacon Pie, Hamburger, Fabric"
+19,3,3,4,16,"Raspberry Muffin, Woolly Hat, Shirt"
+20,3,3,4,17,Blue Sweater
+21,3,3,4,19,"Carrot Cake, Wooly Chaps"
+22,3,3,4,19,-
+23,3,3,4,21,"Cream Cake, Red Berry Cake"
+24,3,3,4,22,Cheesecake
+25,3,3,4,24,"Chili Popcorn, Violet Dress"
+26,3,3,4,26,"Juice Press (Carrot Juice), BB Muffin"
+27,3,3,5,27,Fish Burger (Fish Fillet is Animal Prod)
+28,3,3,5,30,"Apple Pie, Fish Pie, Apple Juice"
+29,3,3,5,31,Ice Cream Maker (Vanilla)
+30,3,3,5,33,"Roasted Tomatoes, Cherry Juice"
+31,3,3,5,36,"Tomato Juice, Berry Juice, BB Cheesecake"
+32,3,3,6,36,(Goat Milk is Animal Product)
+33,4,3,6,39,"Dairy (Goat Cheese), Pizza, Popsicle, BB Muffin"
+34,4,3,6,41,"Feta Pie, Strawberry Ice Cream"
+35,4,3,6,44,"Jam Maker (Apple), Strawberry Cake, Baked Potato"
+36,4,3,6,46,"Chocolate Cake, Raspberry Jam"
+37,4,3,6,48,"Spicy Pizza, Blackberry Jam"
+38,4,3,6,49,"Jeweler (Bracelet), Potato Feta Cake, Cherry Jam"
+39,4,3,7,51,"Honey Extractor (Honey is Animal), Potato Bread, Shep. Pie, Choc. Ice Cream"
+40,4,3,7,53,"Honey Popcorn, Diamond Ring"
+41,4,3,7,55,"Fish and Chips, Iron Bracelet"
+42,4,3,7,57,"Coffee Kiosk (Espresso), Honey Apple Cake"
+43,4,3,7,58,Caffè Latte
+44,4,3,8,59,Choc Popcorn (Lobster is Animal)
+45,4,3,8,61,"Frutti di Mare Pizza, Caffè Mocha, Soothing Pad"
+46,4,3,8,63,"Soup Kitchen (Lobster Soup), Raspberry Mocha"
+47,4,3,8,65,"Hot Chocolate, Tomato Soup"
+48,4,3,8,67,"Candle Maker (Strawberry), Red Scarf, Lobster Skewer"
+49,4,3,8,70,"Flower Shop (Bouquet), Pumpkin Soup, Asparagus Quiche"
+50,4,3,9,71,Sesame Ice Cream (Feathers are Animal)
+51,4,3,9,74,"Candy Machine (Caramel Apple), Pillow, Asparagus Soup"
+52,4,3,9,76,"Toffee, Raspberry Candle"
+53,4,3,9,77,Fish Soup
+54,4,3,9,81,"Sauce Maker (Soy Sauce), Fancy Cake, Chocolate"
+55,4,3,9,81,(No new machine items)
+56,4,3,9,83,Sushi Bar (Sushi Roll)
+57,4,3,9,84,Lollipop
+58,4,3,9,85,Salad Bar (Feta Salad)
+59,4,3,9,87,"Lobster Sushi, Blanket"
+60,4,3,9,91,"Garlic Bread, Jelly Beans, Olive Oil"
+61,4,3,9,92,Sandwich Bar (Veggie Bagel)
+62,4,3,9,95,"Peanuts (Animal), Caramel Latte, BLT Salad, Mayonnaise"
+63,4,3,9,97,"Egg Sushi, Honey Peanuts"
+64,4,3,9,100,"Smoothie Mixer (Berry), Seafood Salad, Snack Mix"
+65,4,3,9,104,"Bacon Toast, Pineapple Cake, Choc Pie, Cabbage Soup"
+66,4,3,9,108,"Lemon Curd, Olive Dip, Egg Sandwich, Green Smoothie"
+67,4,3,9,111,"Pasta Maker (Fresh Pasta), Lemon Pie, Pasta Salad"
+68,4,3,9,114,"Lemon Cake, Peanut Butter Milkshake, Lemon Essential Oil"
+69,4,3,9,117,"Wok Kitchen (Fried Rice), Tomato Sauce, Honey Toast"
+70,4,3,9,121,"Hat Maker (Cloche), Blueberry Chutney, Yogurt/Cucumber Smoothies"
+71,4,3,9,124,"Flower Shawl, Orange Juice, PB&J Sandwich"
+72,4,3,9,130,"Pasta Kitchen (Gnocchi), Winter Veggies, Onion Soup, Lemon Candle, Top Hat"
+73,4,3,9,133,"Noodle Soup, Rice Noodles, Gracious Bouquet"
+74,4,3,9,137,"Marmalade, Veggie Platter, Sun Hat, Veggie Lasagna"
+75,4,3,9,140,"Hot Dog Stand (Hot Dog), Cotton Candy, Coleslaw"
+76,4,3,9,145,"Peach Tart, Big Sushi, Tofu Dog, Beetroot Salad, Plain Donut"
+77,4,3,9,149,"Salsa, Taco, Omelets (Colourful, Spring)"
+78,4,3,9,154,"Orange Sorbet, Potato Soup, Summer Rolls, Corn Dog, Sesame Brittle, Affogato"
+79,4,3,9,158,"Lobster Pasta, Spicy Fish, Cucumber Sandwich, Fish Taco, Cheese Omelet"
+80,4,3,9,161,"Green Tea, Stuffed Peppers, Ginger Essential Oil"
+81,4,3,9,163,"Bell Pepper Soup, Chocolate Fondue"
+82,4,3,9,166,"Fruit Salad, Quesadilla, Crunchy Donut"
+83,4,3,9,170,"Peach Ice Cream, Pasta Carbonara, Broccoli Pasta, Honey Tea, Rice Omelet"
+84,4,3,9,175,"Grape Juice, Summer Salad, Colorful Candles, Honey Soap, Lemon Lotion"
+85,4,3,9,177,"Mint Ice Cream, Mint Essential Oil"
+86,4,3,9,181,"Gingerbread Cookie, Bacon Fondue, Peanut Noodles, Flower Crown, Cream Donut"
+87,4,3,9,186,"Spicy Pasta, Potato Omelet, Nachos, Broccoli Soup, Bacon Fries"
+88,4,3,9,190,"Iced Banana Latte, Mixed Smoothie, Apple Ginger Tea, Bacon Donut, Passion Fruit Juice"
+89,4,3,9,193,"Fruit Cake, Orange Tea, Mushroom Salad, Tofu Stir Fry"
+90,4,3,9,195,"Candy Bouquet, Grilled Eggplant"
+91,4,3,9,198,"Banana Bread, Cheese Fondue, Pickles"
+92,4,3,9,202,"Watermelon Juice, Goat Cheese Toast, Iced Tea, Birthday Bouquet, Passion Fruit Pie"
+93,4,3,9,206,"Soft Bouquet, Black Sesame Smoothie, Exfoliating Soap, Filled Donut"
+94,4,3,9,208,"(Clay ignored - Silo), Tea Pot"
+95,4,3,9,211,"Floral Candle, Chocolate Roll, Canned Fish, Hummus"
+96,4,3,9,214,"Banana Split, Fish Skewer, Passion Fruit Jam, Potted Plant"
+97,4,3,9,217,"Mint Tea, Mushroom Pot Pie, Mango Juice"
+98,4,3,9,221,"Flower Pendant, Chili Poppers, Kimchi, Falafel"
+99,4,3,9,224,"Eggplant Parmesan, Honey Face Mask, Clay Mug, Rich Fudge"
+100,4,3,9,229,"Cocoa Smoothie, Chamomile Tea, Fried Candy Bar, Tart Dressing, Tropical Fondue"
+101,4,3,9,231,"Mushroom Pasta, Macaroon"
+102,4,3,9,235,"Plum Smoothie, Dried Fruit, Mint Fudge, Coconut Ice Cream"
+103,4,3,9,237,"Yogurt Maker (Plain Yogurt), Samosa"
+104,4,3,9,241,"Mushroom Soup, Chili Fudge, Tropical Smoothie, Guava Compote"
+105,4,3,9,242,Strawberry Yogurt
+106,4,3,9,245,"Stew Pot (Chickpea Stew), Veggie Bouquet, Fruit Sorbet"
+107,4,3,9,246,Pomegranate Tea
+108,4,3,9,248,"Lemon Fudge, Pomegranate Cake"
+109,4,3,9,253,"Cupcake Maker (Plain, Guava), Tropical Yogurt, Chili Stew, Hummus Wrap"
+110,4,3,9,255,"Perfumerie (Fresh Diffuser), Rice Ball"
+111,4,3,9,256,Peanut Fudge
+112,4,3,9,258,"Winter Stew, Tropical Cupcake"
+113,4,3,9,259,Zesty Perfume
+114,4,3,9,262,"Waffle Maker (Plain, Berry), Cookie Cupcake"
+115,4,3,9,262,(No new machine items)
+116,4,3,9,263,Calming Diffuser
+117,4,3,9,265,"Orange Salad, Chocolate Waffles"
+118,4,3,9,266,Blueberry Waffles
+119,4,3,9,268,"Porridge Bar (Apple Porridge), Breakfast Waffles"
+120,4,3,9,270,"Sweet Porridge, Pineapple Coconut Bars"
+121,4,3,9,271,Rich Soap
+122,4,3,9,272,Fresh Porridge
+123,4,3,9,272,(No new machine items)
+124,4,3,9,274,Milkshake Bar (Vanilla Milkshake)
+125,4,3,9,275,Mocha Milkshake
+126,4,3,9,276,Fruity Milkshake
